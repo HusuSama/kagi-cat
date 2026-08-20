@@ -1,0 +1,911 @@
+/*
+ * Kagi Catppuccin — Latte + Mocha
+ *
+ * Paste this file into Kagi Settings > Custom CSS.
+ * The light/dark palettes follow Kagi's selected appearance theme.
+ */
+
+:root {
+  color-scheme: light;
+
+  /* Catppuccin Latte */
+  --ctp-rosewater: #dc8a78;
+  --ctp-flamingo: #dd7878;
+  --ctp-pink: #ea76cb;
+  --ctp-mauve: #8839ef;
+  --ctp-red: #d20f39;
+  --ctp-maroon: #e64553;
+  --ctp-peach: #fe640b;
+  --ctp-yellow: #df8e1d;
+  --ctp-green: #40a02b;
+  --ctp-teal: #179299;
+  --ctp-sky: #04a5e5;
+  --ctp-sapphire: #209fb5;
+  --ctp-blue: #1e66f5;
+  --ctp-lavender: #7287fd;
+  --ctp-text: #4c4f69;
+  --ctp-subtext-1: #5c5f77;
+  --ctp-subtext-0: #6c6f85;
+  --ctp-overlay-2: #7c7f93;
+  --ctp-overlay-1: #8c8fa1;
+  --ctp-overlay-0: #9ca0b0;
+  --ctp-surface-2: #acb0be;
+  --ctp-surface-1: #bcc0cc;
+  --ctp-surface-0: #ccd0da;
+  --ctp-base: #eff1f5;
+  --ctp-mantle: #e6e9ef;
+  --ctp-crust: #dce0e8;
+
+  --kagi-bg: var(--ctp-base);
+  --kagi-bg-raised: var(--ctp-mantle);
+  --kagi-bg-card: #f5f6fa;
+  --kagi-bg-menu: #eef0f6;
+  --kagi-bg-input: #f8f9fc;
+  --kagi-text: var(--ctp-text);
+  --kagi-text-muted: var(--ctp-subtext-0);
+  --kagi-border: var(--ctp-surface-0);
+  --kagi-border-strong: var(--ctp-lavender);
+  --kagi-accent: var(--ctp-mauve);
+  --kagi-accent-hover: var(--ctp-blue);
+  --kagi-accent-soft: rgba(136, 57, 239, .12);
+  --kagi-link: var(--ctp-blue);
+  --kagi-link-hover: var(--ctp-mauve);
+  --kagi-shadow: 0 2px 8px rgba(76, 79, 105, .08);
+  --kagi-shadow-hover: 0 10px 24px rgba(76, 79, 105, .16);
+  --kagi-focus-ring: rgba(136, 57, 239, .22);
+
+  /* Kagi's semantic variables */
+  --color-scheme: light;
+  --app-bg: var(--kagi-bg);
+  --app-frame-bg: var(--kagi-bg);
+  --landing-bg: var(--kagi-bg);
+  --app-text: var(--kagi-text);
+  --header-bg: var(--kagi-bg);
+  --input-bg: var(--kagi-bg-input);
+  --color-search-input-border: transparent;
+  --link: var(--kagi-link);
+  --primary: var(--kagi-text);
+  --primary-hover: var(--kagi-link-hover);
+  --primary-hover-hover: var(--kagi-accent-hover);
+  --primary-visited: var(--ctp-pink);
+  --search-result-title: var(--kagi-text);
+  --search-result-title-hover: var(--kagi-link-hover);
+  --search-result-content-text: var(--kagi-text);
+  --search-result-url-link: var(--ctp-teal);
+  --result-item-title-border: transparent;
+  --result-item-title-border_hover: var(--kagi-link-hover);
+  --result-item-highlight: var(--ctp-yellow);
+  --inline-widget-bg: var(--kagi-bg-raised);
+  --inline-widget-hover-bg: var(--ctp-surface-0);
+  --related-item-bg: var(--kagi-bg-raised);
+  --related-item-hover-bg: var(--ctp-surface-0);
+  --site_info_bg: var(--kagi-bg-card);
+  --site_info_bottom_bg: var(--kagi-bg-raised);
+  --btn-primary-bg: var(--kagi-accent);
+  --btn-primary-color: var(--ctp-base);
+  --btn-primary-text: var(--ctp-base);
+  --quick-search-bg: var(--kagi-accent);
+  --quick-search-icon: var(--ctp-base);
+  --box-shadow: rgba(76, 79, 105, .12);
+  --box-shadow-15: rgba(76, 79, 105, .18);
+}
+
+/* Catppuccin Mocha when Kagi selects either dark theme. */
+.theme_moon_dark,
+.theme_dark {
+  color-scheme: dark;
+
+  /* Catppuccin Mocha */
+  --ctp-rosewater: #f5e0dc;
+  --ctp-flamingo: #f2cdcd;
+  --ctp-pink: #f5c2e7;
+  --ctp-mauve: #cba6f7;
+  --ctp-red: #f38ba8;
+  --ctp-maroon: #eba0ac;
+  --ctp-peach: #fab387;
+  --ctp-yellow: #f9e2af;
+  --ctp-green: #a6e3a1;
+  --ctp-teal: #94e2d5;
+  --ctp-sky: #89dceb;
+  --ctp-sapphire: #74c7ec;
+  --ctp-blue: #89b4fa;
+  --ctp-lavender: #b4befe;
+  --ctp-text: #cdd6f4;
+  --ctp-subtext-1: #bac2de;
+  --ctp-subtext-0: #a6adc8;
+  --ctp-overlay-2: #9399b2;
+  --ctp-overlay-1: #7f849c;
+  --ctp-overlay-0: #6c7086;
+  --ctp-surface-2: #585b70;
+  --ctp-surface-1: #45475a;
+  --ctp-surface-0: #313244;
+  --ctp-base: #1e1e2e;
+  --ctp-mantle: #181825;
+  --ctp-crust: #11111b;
+
+  --kagi-bg-card: #242438;
+  --kagi-bg-menu: #1b1b2b;
+  --kagi-bg-input: #181825;
+  --kagi-border-strong: var(--ctp-mauve);
+  --kagi-accent: var(--ctp-mauve);
+  --kagi-accent-hover: var(--ctp-lavender);
+  --kagi-accent-soft: rgba(203, 166, 247, .16);
+  --kagi-link: var(--ctp-blue);
+  --kagi-link-hover: var(--ctp-mauve);
+  --kagi-shadow: 0 2px 10px rgba(17, 17, 27, .30);
+  --kagi-shadow-hover: 0 12px 28px rgba(17, 17, 27, .48);
+  --kagi-focus-ring: rgba(203, 166, 247, .28);
+
+  --color-scheme: dark;
+  --btn-primary-bg: var(--kagi-accent);
+  --btn-primary-color: var(--ctp-base);
+  --btn-primary-text: var(--ctp-base);
+  --quick-search-bg: var(--kagi-accent);
+  --quick-search-icon: var(--ctp-base);
+  --box-shadow: rgba(17, 17, 27, .35);
+  --box-shadow-15: rgba(17, 17, 27, .50);
+}
+
+/* Keep the palette in sync with Kagi's conditional dark mode. */
+@media (prefers-color-scheme: dark) {
+  .theme_moon_dark_conditional {
+    color-scheme: dark;
+    --color-search-input-border: transparent;
+    --ctp-rosewater: #f5e0dc;
+    --ctp-flamingo: #f2cdcd;
+    --ctp-pink: #f5c2e7;
+    --ctp-mauve: #cba6f7;
+    --ctp-red: #f38ba8;
+    --ctp-maroon: #eba0ac;
+    --ctp-peach: #fab387;
+    --ctp-yellow: #f9e2af;
+    --ctp-green: #a6e3a1;
+    --ctp-teal: #94e2d5;
+    --ctp-sky: #89dceb;
+    --ctp-sapphire: #74c7ec;
+    --ctp-blue: #89b4fa;
+    --ctp-lavender: #b4befe;
+    --ctp-text: #cdd6f4;
+    --ctp-subtext-1: #bac2de;
+    --ctp-subtext-0: #a6adc8;
+    --ctp-overlay-2: #9399b2;
+    --ctp-overlay-1: #7f849c;
+    --ctp-overlay-0: #6c7086;
+    --ctp-surface-2: #585b70;
+    --ctp-surface-1: #45475a;
+    --ctp-surface-0: #313244;
+    --ctp-base: #1e1e2e;
+    --ctp-mantle: #181825;
+    --ctp-crust: #11111b;
+  }
+}
+
+/* Base surface and left-aligned content. */
+html,
+body {
+  background: var(--kagi-bg) !important;
+  color: var(--kagi-text);
+}
+
+body {
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+.main-center-box .search-form,
+.main-center-box .search-results,
+.main-center-box .sri-group,
+.main-center-box .search-result {
+  margin-left: 0;
+  margin-right: auto;
+  width: min(100%, 900px);
+}
+
+/* Keep Kagi's top chrome on the page background; no partial-width color band. */
+header,
+.top-panel,
+.m-h {
+  background: var(--kagi-bg) !important;
+}
+
+header {
+  box-sizing: border-box;
+  width: 100%;
+}
+
+/* Keep the favicon beside the title without clipping Kagi's title actions or menus. */
+.search-result,
+.sri-group {
+  overflow: visible;
+}
+
+.__sri-title {
+  align-items: center;
+  display: flex !important;
+  gap: .55rem;
+  max-width: 100%;
+  min-width: 0;
+}
+.__sri-title:has(> .__domain-favicon),
+.__sri-title:has(> .domain-favicon) {
+  padding-left: 34px !important;
+  position: relative !important;
+}
+
+.__sri-title > .__domain-favicon,
+.__sri-title > .domain-favicon {
+  flex: 0 0 auto;
+  height: 1.15rem;
+  left: 0 !important;
+  margin: 0 !important;
+  max-height: 1.15rem;
+  max-width: 1.15rem;
+  object-fit: contain;
+  position: absolute !important;
+  top: 50% !important;
+  transform: translateY(-50%) !important;
+  width: 1.15rem;
+}
+
+.__sri-title-box {
+  align-items: center;
+  display: flex;
+  flex: 1 1 auto;
+  gap: .55rem;
+  margin-left: .2rem;
+  max-width: none;
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.__sri-title-box > .__sri_title_link,
+.__sri-title-box > .__sri_title_link._0_sri_title_link._0_URL {
+  flex: 1 1 auto;
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.__sri-title-box > :not(.__sri_title_link):not(.__sri_title_link._0_sri_title_link._0_URL) {
+  flex: 0 0 auto;
+  max-width: none;
+  pointer-events: auto !important;
+  position: relative;
+  z-index: 2;
+}
+
+.__sri-title .__sri_title_link,
+.__sri_title_link._0_sri_title_link._0_URL {
+  max-width: 100%;
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+/* Keep Kagi's two title actions visible and clickable at the right edge. */
+.__sri-title > :not(.__domain-favicon):not(.domain-favicon):not(.__sri-title-box) {
+  flex: 0 0 auto;
+  max-width: none;
+  position: relative;
+  z-index: 2;
+}
+
+.__sri-title button,
+.__sri-title [role="button"],
+.__sri-title .btn,
+.__sri-title a:not(.__sri_title_link),
+.__sri-title .sri_more_menu_box,
+.__sri-title .rewrite_icon {
+  flex: 0 0 auto;
+  pointer-events: auto !important;
+}
+
+.sri_more_menu_box,
+.sri_more_menu,
+._0_quick_answer_trigger_btn {
+  overflow: visible !important;
+  pointer-events: auto !important;
+  z-index: 4;
+}
+
+.search-result:has(.sri_more_menu),
+.search-result:has(.dd-list),
+.sri-group:has(.sri_more_menu),
+.sri-group:has(.dd-list) {
+  position: relative;
+  z-index: 5;
+}
+/* One border wraps the whole search field (input, submit button, and the
+ * suggestion dropdown); every inner control stays borderless. */
+.search-form,
+.search-form-container,
+.search-input-wrapper,
+.search-input,
+.search_area {
+  border: 0 !important;
+  outline: 0 !important;
+}
+
+form#form,
+.search-form form,
+.search-form #form,
+.search-input-container {
+  background: var(--kagi-bg-input) !important;
+  border: 1px solid var(--kagi-border) !important;
+  box-shadow: none !important;
+  outline: 0 !important;
+  transition: border-color .18s ease;
+}
+
+/* Guard against a doubled border when the wrappers are nested. */
+form#form .search-input-container {
+  border: 0 !important;
+}
+
+/* The whole search area stacks above result toolbars and their menus, so the
+ * suggestion dropdown is never covered by them. */
+.search-form,
+form#form {
+  position: relative;
+  z-index: 300;
+}
+
+.search-form:focus-within,
+.search-form-container:focus-within,
+.search-input-wrapper:focus-within,
+.search-input:focus-within,
+.search_area:focus-within {
+  border: 0 !important;
+  outline: 0 !important;
+}
+
+/* Focus keeps the same neutral border. No glow and no lift: any transform or
+ * geometry change here shifts the form under the suggestion dropdown and
+ * breaks their alignment. */
+form#form:focus-within,
+.search-form form:focus-within,
+.search-form #form:focus-within,
+.search-input-container:focus-within {
+  border-color: var(--kagi-border) !important;
+  outline: 0 !important;
+}
+
+/* The suggestion list hugs the bottom of the input on its own surface. Kagi's
+ * own positioning is left untouched (no margin/inset overrides) so the list
+ * cannot end up covering the input. */
+.auto_suggestions {
+  background: var(--kagi-bg-menu) !important;
+  border: 1px solid var(--kagi-border) !important;
+  border-radius: 0 0 12px 12px;
+  box-shadow: none !important;
+  outline: 0 !important;
+  z-index: 310;
+}
+
+.auto_suggestions.--visible {
+  border-top: 0 !important;
+}
+
+.search-form::before,
+.search-form::after,
+.search-form-container::before,
+.search-form-container::after,
+.search-input-container::before,
+.search-input-container::after,
+.search-input-wrapper::before,
+.search-input-wrapper::after {
+  border: 0 !important;
+  box-shadow: none !important;
+  outline: 0 !important;
+}
+
+#promptBox:focus-visible,
+.search-form input[type="search"]:focus-visible,
+.search-form input[type="text"]:focus-visible {
+  border: 0 !important;
+  outline: 0 !important;
+}
+
+#promptBox,
+.search-form input[type="search"],
+.search-form input[type="text"] {
+  background: transparent !important;
+  color: var(--kagi-text) !important;
+  caret-color: var(--kagi-accent);
+}
+
+#promptBox::placeholder,
+.search-form input::placeholder {
+  color: var(--kagi-text-muted);
+}
+
+/* One outer card per result; grouped child pages remain visibly subordinate. */
+.search-result,
+.sri-group {
+  background: var(--kagi-bg-card) !important;
+  border: 1px solid var(--kagi-border) !important;
+  box-sizing: border-box;
+  border-radius: 14px;
+  box-shadow: var(--kagi-shadow);
+  margin-bottom: 14px !important;
+  padding: 18px 20px !important;
+  transition: border-color .18s ease, box-shadow .18s ease, transform .18s ease, background-color .18s ease;
+}
+
+.search-result:hover,
+.sri-group:hover,
+.search-result:focus-within,
+.sri-group:focus-within {
+  background: var(--kagi-bg-raised) !important;
+  border-color: var(--kagi-accent) !important;
+  box-shadow: var(--kagi-shadow-hover);
+  transform: translateY(-3px);
+}
+
+.sri-group > .search-result,
+.sri-group > ._0_SRI.search-result,
+.sri-group .sr-group .search-result {
+  background: transparent !important;
+  border: 0 !important;
+  border-radius: 0;
+  box-shadow: none !important;
+  margin-bottom: 0 !important;
+  padding: 0 !important;
+  transform: none !important;
+}
+
+.sri-group .sr-group {
+  border-left: 2px solid var(--kagi-border-strong);
+  margin: 12px 0 0 10px;
+  padding: 2px 0 2px 18px !important;
+}
+
+.sri-group .sr-group > * + * {
+  border-top: 1px solid var(--kagi-border);
+  margin-top: 12px;
+  padding-top: 12px;
+}
+
+/* Result links: readable by default, visibly themed on hover/focus. */
+.__sri-title .__sri_title_link,
+.__sri_title_link._0_sri_title_link._0_URL,
+.__srgi-title a,
+.search-result a,
+.sri-group a {
+  color: var(--kagi-link);
+  transition: color .15s ease, border-color .15s ease;
+}
+/* :visited cannot create/remove content for privacy. The badge always occupies
+ * one compact slot, but is fully transparent until the link is visited. */
+.__sri-title .__sri_title_link::after,
+.__sri_title_link._0_sri_title_link._0_URL::after {
+  align-items: center;
+  background-color: transparent;
+  border: 1px solid transparent;
+  border-radius: 999px;
+  color: transparent;
+  content: "✓";
+  display: inline-flex;
+  font-size: .65rem;
+  font-weight: 800;
+  height: 1rem;
+  justify-content: center;
+  line-height: 1;
+  margin-inline-start: .55rem;
+  vertical-align: .12em;
+  width: 1rem;
+}
+
+.__sri-title .__sri_title_link:visited::after,
+.__sri_title_link._0_sri_title_link._0_URL:visited::after {
+  background-color: var(--primary-visited);
+  border-color: var(--primary-visited);
+  color: var(--ctp-base);
+}
+
+.__sri-title .__sri_title_link:hover,
+.__sri-title .__sri_title_link:focus-visible,
+.__sri_title_link._0_sri_title_link._0_URL:hover,
+.__srgi-title a:hover,
+.search-result a:hover,
+.sri-group a:hover {
+  color: var(--kagi-link-hover) !important;
+}
+
+.__sri-title .__sri_title_link,
+.__sri_title_link._0_sri_title_link._0_URL {
+  border-bottom: 1px solid transparent;
+  color: var(--kagi-text);
+  font-weight: 700;
+}
+
+.__sri-title .__sri_title_link:hover,
+.__sri_title_link._0_sri_title_link._0_URL:hover {
+  border-bottom-color: var(--kagi-link-hover);
+}
+
+
+.sri-desc,
+.sri-desc * {
+  color: var(--kagi-text) !important;
+}
+
+.sri-url,
+.sri-url a,
+.sri_url_path_box,
+.sri-url .path {
+  color: var(--ctp-teal) !important;
+}
+
+span.domain,
+span.__domain-name,
+.widget-simple .__domain-name {
+  background: var(--kagi-accent-soft) !important;
+  border-radius: 5px;
+  color: var(--kagi-text) !important;
+  padding: 2px 6px;
+}
+
+/* Shared feedback for buttons, controls, tabs, and clickable links. */
+button,
+.btn,
+[role="button"],
+input[type="submit"],
+input[type="button"],
+.k_ui_dropdown,
+.nav-item,
+.header-btn,
+a.btn {
+  transition: background-color .15s ease, border-color .15s ease, color .15s ease, box-shadow .15s ease, transform .08s ease;
+}
+
+button:hover,
+.btn:hover,
+[role="button"]:hover,
+input[type="submit"]:hover,
+input[type="button"]:hover,
+.nav-item:hover,
+.header-btn:hover,
+a.btn:hover {
+  filter: brightness(1.06);
+}
+
+button:active,
+.btn:active,
+[role="button"]:active,
+input[type="submit"]:active,
+input[type="button"]:active,
+.nav-item:active,
+.header-btn:active,
+a.btn:active {
+  transform: translateY(1px) scale(.97);
+  box-shadow: inset 0 2px 5px rgba(17, 17, 27, .24) !important;
+}
+
+/* Dropdown triggers render their popup list as a descendant, so a filter or
+ * transform on the trigger would brighten/shift the open panel with it
+ * (filters apply to the whole rendered subtree and cannot be cancelled from
+ * a child). Their feedback is a tint on the trigger surface only. */
+.k_ui_dropdown:hover {
+  background-color: var(--kagi-accent-soft);
+}
+
+:is(button, .btn, [role="button"], .k_ui_dropdown, .nav-item, .header-btn)
+  :is(.k_ui_dropdown_data_list, ._0_k_ui_dropdown_data_list, .dd-list),
+:is(button, .btn, [role="button"], .k_ui_dropdown, .nav-item, .header-btn):has(
+    .k_ui_dropdown_data_list,
+    ._0_k_ui_dropdown_data_list,
+    .dd-list
+  ):is(:hover, :active) {
+  box-shadow: none !important;
+  filter: none !important;
+  transform: none !important;
+}
+
+button:focus-visible,
+.btn:focus-visible,
+[role="button"]:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible,
+a:focus-visible {
+  outline: 2px solid var(--kagi-accent-hover) !important;
+  outline-offset: 2px;
+}
+
+#submit,
+.btn.--primary,
+button.--primary,
+input[type="submit"] {
+  background: var(--kagi-accent) !important;
+  border-color: var(--kagi-accent) !important;
+  color: var(--ctp-base) !important;
+  box-shadow: 0 2px 6px var(--kagi-focus-ring);
+}
+
+#submit:hover,
+.btn.--primary:hover,
+button.--primary:hover,
+input[type="submit"]:hover {
+  background: var(--kagi-accent-hover) !important;
+  border-color: var(--kagi-accent-hover) !important;
+}
+
+/* All filters and action menus share one stable, slightly deeper surface.
+ * The landing-page filter row uses the same dropdown component but outside a
+ * `.dropdown`/`.sidebar-filter-nav-form` container, so it is listed here
+ * explicitly to stay identical to the search page. */
+.k_ui_dropdown_data_list,
+._0_k_ui_dropdown_data_list,
+.dropdown .dd-list,
+.sidebar-filter-nav-form .dd-list,
+._0_landing_filters .dd-list,
+._0_landing_filters .k_ui_dropdown_data_list,
+._0_more_search_box,
+.sri_more_menu,
+.quick-settings,
+.quick-settings-footer,
+dialog,
+.ranked-box-wrapper,
+.d-info-body {
+  background: var(--kagi-bg-menu) !important;
+  border: 1px solid var(--kagi-border) !important;
+  color: var(--kagi-text);
+  filter: none !important;
+  opacity: 1 !important;
+  overflow: visible;
+}
+
+/* More actions: the panel stays opaque; only the hovered option is tinted.
+ * It stacks below the search form (z-index 300) so the suggestion dropdown
+ * always covers this box and its trigger icon. */
+.more_search_dropdown_box.flex,
+.more_search_dropdown_box.flex:hover,
+.more_search_dropdown_box.flex:focus,
+.more_search_dropdown_box.flex:focus-within {
+  background-color: var(--kagi-bg-menu) !important;
+  backdrop-filter: none !important;
+  filter: none !important;
+  isolation: isolate;
+  mix-blend-mode: normal !important;
+  opacity: 1 !important;
+  position: relative;
+  transition: none !important;
+  z-index: 40 !important;
+}
+
+.more_search_dropdown_box.flex *,
+.more_search_dropdown_box.flex *:focus {
+  backdrop-filter: none !important;
+  filter: none !important;
+  opacity: 1 !important;
+}
+
+.more_search_dropdown_box.flex > *:hover,
+.more_search_dropdown_box.flex :is(a, button, li, [role="menuitem"], .nav-item-link):hover {
+  background-color: var(--kagi-accent-soft) !important;
+  color: var(--kagi-text) !important;
+  filter: none !important;
+  opacity: 1 !important;
+}
+
+.k_ui_dropdown_data_list:hover,
+._0_k_ui_dropdown_data_list:hover,
+.dropdown .dd-list:hover,
+.sidebar-filter-nav-form .dd-list:hover,
+._0_landing_filters .dd-list:hover,
+._0_more_search_box:hover,
+.sri_more_menu:hover,
+.quick-settings:hover,
+dialog:hover,
+.ranked-box-wrapper:hover,
+.d-info-body:hover {
+  background: var(--kagi-bg-menu) !important;
+  filter: none !important;
+  opacity: 1 !important;
+}
+
+.k_ui_dropdown_data_list li:hover,
+.k_ui_dropdown_data_list .list_items > div:hover,
+._0_k_ui_dropdown_data_list li:hover,
+.dropdown .dd-list li:hover,
+.sidebar-filter-nav-form .dd-list li:hover,
+._0_landing_filters .dd-list li:hover,
+._0_landing_filters .dd-list a:hover,
+._0_landing_filters .dd-list button:hover,
+._0_more_search_box li:hover,
+.sri_more_menu li:hover,
+.sri_more_menu a:hover,
+.sri_more_menu button:hover {
+  background: var(--kagi-accent-soft) !important;
+  color: var(--kagi-text) !important;
+  filter: none !important;
+  opacity: 1 !important;
+}
+
+.k_ui_dropdown_data_list,
+._0_k_ui_dropdown_data_list,
+.dropdown .dd-list,
+.sidebar-filter-nav-form .dd-list,
+._0_landing_filters .dd-list,
+._0_more_search_box,
+.sri_more_menu {
+  box-shadow: var(--kagi-shadow-hover) !important;
+  z-index: 9999 !important;
+}
+
+/* The landing filter triggers sit in a stacking context of their own so the
+ * open list floats above neighboring filter buttons, yet stays below the
+ * search form (z-index 300) so the suggestion dropdown covers the filters. */
+._0_landing_filters {
+  position: relative;
+  z-index: 200;
+}
+
+._0_landing_filters .dropdown,
+._0_landing_filters .k_ui_dropdown {
+  position: relative;
+}
+
+._0_landing_filters .dropdown:has(.dd-list),
+._0_landing_filters .k_ui_dropdown:focus-within {
+  z-index: 210;
+}
+
+/* A hovered/focused result is translated for the card lift. That transform
+ * would otherwise trap the positioned modal in the card's containing block.
+ * The card is also the modal's containing block, so the panel sits beside the
+ * result that opened it instead of at the viewport corner. */
+.sri-group:has(#domainInfoModal),
+.search-result:has(#domainInfoModal) {
+  position: relative !important;
+  transform: none !important;
+}
+
+/* The panel anchors to the card, so no element between the card and the
+ * panel may interpose its own containing block. Every intermediate ancestor
+ * (title row, title box, the action-button wrapper the panel is rendered in)
+ * is forced static; otherwise the panel top-aligns with the title instead of
+ * the card. */
+.search-result:has(#domainInfoModal) *:has(#domainInfoModal),
+.sri-group:has(#domainInfoModal) *:has(#domainInfoModal) {
+  position: static !important;
+  transform: none !important;
+}
+
+.search-result:has(#domainInfoModal) .__sri-title,
+.sri-group:has(#domainInfoModal) .__sri-title {
+  padding-left: 0 !important;
+  position: static !important;
+}
+
+.search-result:has(#domainInfoModal) .__sri-title > .__domain-favicon,
+.search-result:has(#domainInfoModal) .__sri-title > .domain-favicon,
+.sri-group:has(#domainInfoModal) .__sri-title > .__domain-favicon,
+.sri-group:has(#domainInfoModal) .__sri-title > .domain-favicon {
+  left: auto !important;
+  position: static !important;
+  top: auto !important;
+  transform: none !important;
+}
+
+/* The domain panel is anchored to the result card that opened it: its top
+ * edge lines up with the card's outer top edge and it sits to the right of
+ * the card with a comfortable gutter. */
+#domainInfoModal {
+  animation: none !important;
+  background: transparent !important;
+  border: 0 !important;
+  bottom: auto !important;
+  display: none !important;
+  filter: none !important;
+  height: auto !important;
+  left: calc(100% + 20px) !important;
+  margin: 0 !important;
+  opacity: 1 !important;
+  overflow: visible !important;
+  position: absolute !important;
+  right: auto !important;
+  top: -1px !important;
+  transform: none !important;
+  transition: none !important;
+  translate: none !important;
+  width: min(23rem, calc(100vw - 24px)) !important;
+  z-index: 100001 !important;
+}
+
+#domainInfoModal.--open,
+#domainInfoModal[aria-hidden="false"],
+#domainInfoModal[style*="display: block"],
+#domainInfoModal[style*="display:block"] {
+  display: block !important;
+}
+
+/* The panel itself is removed from the title's flex layout while closed and
+ * remains a layer over the page when Kagi opens it. Kagi's own fade/slide-in
+ * animation starts from opacity 0, which reads as a transparent flash; it is
+ * disabled here so the panel appears fully opaque immediately. */
+#domainInfoModal .ranked-box-wrapper {
+  animation: none !important;
+  display: flex;
+  flex-direction: column;
+  margin: 0 !important;
+  max-height: min(80vh, calc(100dvh - 24px)) !important;
+  max-width: none !important;
+  min-height: 0 !important;
+  min-width: 0 !important;
+  opacity: 1 !important;
+  overflow: hidden !important;
+  transform: none !important;
+  transition: none !important;
+  width: 100% !important;
+}
+
+/* No fade of any kind inside the panel: Kagi starts the panel (and, in some
+ * builds, an inner layer) at opacity 0 and animates or transitions it in.
+ * Killing animations AND transitions on every descendant removes the
+ * transparent first frames regardless of which layer carries the fade. */
+#domainInfoModal,
+#domainInfoModal * {
+  animation: none !important;
+  backdrop-filter: none !important;
+  transition: none !important;
+}
+
+#domainInfoModal,
+#domainInfoModal .ranked-box-wrapper,
+#domainInfoModal .d-info-body {
+  opacity: 1 !important;
+}
+
+#domainInfoModal .d-info-body {
+  min-height: 0 !important;
+  overflow-x: hidden !important;
+  overflow-y: auto !important;
+  overscroll-behavior: contain;
+}
+
+:focus-visible {
+  border-radius: 6px;
+}
+
+/* Avoid hover motion for users who explicitly disable animation. */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    transition-duration: .01ms !important;
+    animation-duration: .01ms !important;
+    animation-iteration-count: 1 !important;
+  }
+
+  .search-result:hover,
+  .sri-group:hover,
+  .search-result:focus-within,
+  .sri-group:focus-within,
+  form#form:focus-within {
+    transform: none;
+  }
+}
+
+@media (max-width: 766px) {
+  .main-center-box > * {
+    width: 100%;
+  }
+
+  .search-result,
+  .sri-group {
+    border-radius: 11px;
+    margin-bottom: 10px !important;
+    padding: 14px 15px !important;
+  }
+
+  .sri-group .sr-group {
+    margin-left: 4px;
+    padding-left: 13px !important;
+  }
+
+  form#form,
+  .search-form form,
+  .search-form #form {
+    border-radius: 12px;
+  }
+}
